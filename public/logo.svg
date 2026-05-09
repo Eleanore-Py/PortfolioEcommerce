@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="200" fill="black" rx="8"/>
+  
+  <!-- Geometric design -->
+  <g stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top horizontal line -->
+    <line x1="40" y1="50" x2="160" y2="50"/>
+    
+    <!-- Left vertical line -->
+    <line x1="60" y1="30" x2="60" y2="170"/>
+    
+    <!-- Bottom horizontal line -->
+    <line x1="40" y1="150" x2="160" y2="150"/>
+    
+    <!-- Right vertical line -->
+    <line x1="140" y1="30" x2="140" y2="170"/>
+    
+    <!-- Center crossing lines -->
+    <line x1="40" y1="100" x2="160" y2="100"/>
+    <line x1="100" y1="30" x2="100" y2="170"/>
+  </g>
+  
+  <!-- Center accent square -->
+  <rect x="85" y="85" width="30" height="30" fill="white" rx="2"/>
+</svg>
